@@ -3,8 +3,8 @@
 <title>펫멍 (Gazelings) 개인정보처리방침</title>
 <style>body{max-width:760px;margin:0 auto;padding:32px 16px 64px;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Noto Sans KR",sans-serif;color:#1c211d;background:#fff}h1{font-size:26px}h2{font-size:18px;margin-top:28px}hr{margin:48px 0}</style></head><body>
 <h1>펫멍 개인정보처리방침</h1>
-<p>시행일: 2026년 12월 24일 (이전 버전: 2026년 12월 21일)</p>
-<p>펫멍에는 회원가입이 없습니다. 개발자 서버는 공지와 기능 상태를 알려 주고, 펫 그림을 내려 주고 선물 코드를 확인하는 데만 쓰며, 이름·연락처·위치·폰 기종·광고 ID는 받지 않습니다. 위치 등 아래 권한은 모두 선택이며, 허용하지 않아도 앱을 쓸 수 있습니다.</p>
+<p>시행일: 2026년 12월 26일 (이전 버전: 2026년 12월 24일)</p>
+<p>펫멍에는 회원가입이 없습니다. 개발자 서버는 공지와 기능 상태를 알려 주고, 펫 그림을 내려 주고, 선물 코드를 확인하고, 편지를 읽었는지 알려 주는 데만 쓰며, 이름·연락처·위치·폰 기종·광고 ID는 받지 않습니다. 위치 등 아래 권한은 모두 선택이며, 허용하지 않아도 앱을 쓸 수 있습니다.</p>
 <h2>폰 밖으로 전송되는 정보</h2>
 <ul>
 <li><b>대략적인 위치:</b> 앱 화면이 열려 있을 때 확인해 폰에 저장합니다. 날씨를 받아 오기 위해 소수 둘째 자리로 줄인 좌표(약 1km)를 노르웨이 기상청(MET Norway)에 보냅니다. 이때 다른 인터넷 접속처럼 IP 주소가 함께 전달됩니다. 지역 이름을 표시하기 위해 안드로이드의 주소 변환 서비스(보통 Google이 제공)도 사용합니다.</li>
@@ -13,16 +13,17 @@
 <li><b>선물 코드 (개발자 서버):</b> 선물 코드를 입력하면 그 코드가 개발자 서버로 전달됩니다. 서버는 코드가 맞는지 확인하고 코드별 사용 횟수만 셉니다. 누가 썼는지는 저장하지 않습니다. 코드가 틀리면 마구 입력하는 것을 막기 위해, IP 주소를 알아볼 수 없는 값으로 바꿔 틀린 횟수와 함께 약 하루 동안 저장한 뒤 지웁니다(서버의 복구용 사본에는 그 뒤 최대 7일 더 남을 수 있습니다). 선물로 받은 펫이 있으면 하루에 한 번쯤 그 펫의 번호를 보내 계속 쓸 수 있는지 확인합니다.</li>
 <li><b>광고 (Google AdMob):</b> 무료 버전에서 '광고 보고 뽑기'를 쓸 수 있도록 펫 도감 화면에서 Google AdMob 보상형 광고를 불러옵니다. 이때 Google이 광고 ID, IP 주소로 추정한 대략적인 위치, 기기 정보, 광고 시청·클릭 같은 상호작용, 비정상 종료와 진단 정보를 수집해 광고 표시, 광고 성과 측정, 부정 사용 방지에 사용합니다. 광고 ID는 폰 설정의 개인정보 보호 &gt; 광고에서 재설정하거나 삭제할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google의 파트너 사이트 데이터 사용 안내</a>를 참고하세요.</li>
 <li><b>구매 (Google Play 결제):</b> 펫과 프리미엄 구매는 Google Play 결제로 처리됩니다. 카드 번호 같은 결제 정보는 개발자에게 전달되지 않으며, 앱은 Google Play에서 구매 여부만 확인해 폰에 저장합니다.</li>
-<li><b>친구네 놀러 가기:</b> 초대 링크에는 고른 펫의 종류와 자란 정도, 보낸 시각, 직접 입력한 이름과 한마디만 담깁니다. 링크는 사용자가 고른 앱(카카오톡 등)으로 직접 보내며, 이름과 한마디는 개발자 서버로 전달되지 않습니다. 선물 코드로 받은 펫을 보낼 때는 개발자 서버에서 며칠 동안 쓸 수 있는 방문증을 받아 링크에 함께 담고, 받은 사람의 앱은 그 방문증으로 펫 그림을 내려받습니다. 링크를 웹에서 열면 GitHub Pages의 안내 페이지가 표시되는데, 초대 내용은 주소의 # 뒷부분에 있어 웹 서버로 전송되지 않습니다(GitHub가 일반적인 접속 기록을 남길 수 있습니다). 맞이한 손님 정보는 폰에만 24시간 보관됩니다.</li>
+<li><b>친구네 놀러 가기:</b> 초대 링크에는 고른 펫의 종류와 자란 정도, 보낸 시각, 직접 입력한 이름과 한마디(또는 편지 글), 놀러 가기·편지·장난 중 무엇인지만 담깁니다. 링크는 사용자가 고른 앱(카카오톡 등)으로 직접 보내며, 이름과 한마디, 편지 글은 개발자 서버로 전달되지 않습니다. 선물 코드로 받은 펫을 보낼 때는 개발자 서버에서 며칠 동안 쓸 수 있는 방문증을 받아 링크에 함께 담고, 받은 사람의 앱은 그 방문증으로 펫 그림을 내려받습니다. 링크를 웹에서 열면 GitHub Pages의 안내 페이지가 표시되는데, 초대 내용은 주소의 # 뒷부분에 있어 웹 서버로 전송되지 않습니다(GitHub가 일반적인 접속 기록을 남길 수 있습니다). 맞이한 손님 정보는 폰에만 24시간 보관됩니다.</li>
+<li><b>펫 편지 (개발자 서버):</b> 편지 글과 이름은 초대 링크 안에만 담기며 개발자 서버로 전달되지 않습니다. 링크를 받은 사람은 누구나 편지를 읽을 수 있습니다. 받은 사람이 편지를 읽으면 편지마다 무작위로 만든 번호, 하트를 보냈는지, 읽은 시각을 개발자 서버에 저장하고 약 8일 뒤 지웁니다. 이 번호를 마구 보내는 것을 막기 위해, 읽은 사람의 IP 주소를 알아볼 수 없는 값으로 바꿔 보낸 횟수와 함께 약 하루 동안 저장한 뒤 지웁니다(두 기록 모두 서버의 복구용 사본에는 그 뒤 최대 7일 더 남을 수 있습니다). 보낸 편지의 답을 기다리는 동안에는 앱과 배경화면이 이 번호를 개발자 서버에 보내 읽었는지 확인합니다. 확인할 때 전달되는 IP 주소는 답을 보내는 데만 쓰고 기록으로 남기지 않습니다. 받은 편지를 나중에 열려고 기다리게 하면 편지 글을 폰에만 최대 24시간 보관하고, 열면 바로 지웁니다.</li>
 <li><b>문의 메일:</b> 직접 보내신 경우 이메일 주소와 내용을 답변에만 사용합니다.</li>
 </ul>
 <h2>개발자 서버와 국외 처리</h2>
-<p>개발자 서버는 Cloudflare, Inc.에 맡겨 운영합니다. 위에서 설명한 공지와 기능 상태, 펫 그림 받기, 선물 코드, 친구네 놀러 가기 기능을 제공하는 데 필요한 처리입니다.</p>
+<p>개발자 서버는 Cloudflare, Inc.에 맡겨 운영합니다. 위에서 설명한 공지와 기능 상태, 펫 그림 받기, 선물 코드, 친구네 놀러 가기, 펫 편지 기능을 제공하는 데 필요한 처리입니다.</p>
 <ul>
 <li><b>받는 곳:</b> Cloudflare, Inc. (미국, privacyquestions@cloudflare.com)</li>
-<li><b>항목:</b> IP 주소, 받을 펫의 종류 또는 번호, 입력한 선물 코드, 방문증</li>
-<li><b>국가, 시기와 방법:</b> 미국 등 Cloudflare 데이터 센터가 있는 국가. 해당 기능을 쓸 때 암호화된 인터넷 연결로 전달</li>
-<li><b>목적과 보관 기간:</b> 서버 운영과 보안. 개발자 서버에 저장하는 이용자 관련 정보는 위에 적은 틀린 횟수 기록뿐입니다. Cloudflare가 보안을 위해 직접 처리하는 정보는 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보처리방침</a>을 따릅니다.</li>
+<li><b>항목:</b> IP 주소, 받을 펫의 종류 또는 번호, 입력한 선물 코드, 방문증, 편지마다 무작위로 만든 번호와 하트를 보냈는지</li>
+<li><b>국가, 시기와 방법:</b> 미국 등 Cloudflare 데이터 센터가 있는 국가. 해당 기능을 쓸 때(보낸 편지의 답을 기다리는 동안에는 배경화면이 보일 때도) 암호화된 인터넷 연결로 전달</li>
+<li><b>목적과 보관 기간:</b> 서버 운영과 보안. 개발자 서버에 저장하는 이용자 관련 정보는 위에 적은 선물 코드의 틀린 횟수 기록, 편지를 읽은 기록과 그 횟수 기록뿐입니다. Cloudflare가 보안을 위해 직접 처리하는 정보는 <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 개인정보처리방침</a>을 따릅니다.</li>
 <li><b>원하지 않을 때:</b> 인터넷 연결을 끄면 전달되지 않습니다. 앱에 들어 있는 펫과는 그대로 지낼 수 있습니다.</li>
 </ul>
 <h2>폰 안에서만 쓰는 정보</h2>
@@ -34,13 +35,13 @@
 </ul>
 <p>이 정보는 개발자나 다른 회사에 보내지 않습니다.</p>
 <h2>보관과 삭제</h2>
-<p>설정과 저장된 위치 등은 폰에 보관되며 앱을 삭제하면 함께 지워집니다. 폰에서 Google 백업을 켜 두었다면 앱 데이터가 사용자의 Google 계정에 백업될 수 있고, Google 계정의 백업 설정에서 삭제할 수 있습니다. 내려받은 펫 그림, 선물 펫의 확인 정보와 선물 펫에게 지어 준 이름은 백업하지 않습니다.</p>
+<p>설정과 저장된 위치 등은 폰에 보관되며 앱을 삭제하면 함께 지워집니다. 폰에서 Google 백업을 켜 두었다면 앱 데이터가 사용자의 Google 계정에 백업될 수 있고, Google 계정의 백업 설정에서 삭제할 수 있습니다. 내려받은 펫 그림, 선물 펫의 확인 정보와 선물 펫에게 지어 준 이름, 편지와 배달 기록은 백업하지 않습니다.</p>
 <h2>어린이</h2><p>펫멍은 만 13세 미만 어린이를 대상으로 하지 않습니다.</p>
 <h2>변경과 문의</h2><p>방침이 바뀌면 이 페이지에 새 시행일과 함께 알립니다. 문의: woojin9.choe@gmail.com</p>
 <hr>
 <h1 lang="en">Gazelings Privacy Policy</h1>
 <div lang="en">
-<p>Gazelings has no accounts. The developer's server is used only to provide notices and feature status, deliver pet art and check gift codes; it does not receive your name, contact details, location, phone model or advertising ID. Every permission below is optional.</p>
+<p>Gazelings has no accounts. The developer's server is used only to provide notices and feature status, deliver pet art, check gift codes and tell you whether a letter has been read; it does not receive your name, contact details, location, phone model or advertising ID. Every permission below is optional.</p>
 <h2>Sent off your device</h2>
 <ul>
 <li><b>Approximate location:</b> checked while the app screen is open and saved on your device. Coordinates rounded to two decimals (about 1 km) are sent to the Norwegian Meteorological Institute (MET Norway) to get the weather. As with any internet request, your IP address is received too. Android's geocoding service (usually provided by Google) is used to show the place name.</li>
@@ -49,16 +50,17 @@
 <li><b>Gift codes (developer's server):</b> a gift code you enter is sent to the developer's server, which checks it and counts only how many times each code is used, not who used it. If a code is wrong, your IP address is turned into an unreadable value and stored with the number of wrong tries for about a day, to stop guessing, then deleted (it may remain in the server's recovery copies for up to 7 more days). If you have a gift pet, the app sends that pet's ID about once a day to check that it can still be used.</li>
 <li><b>Ads (Google AdMob):</b> in the free version, the pet book loads Google AdMob rewarded ads for the “watch an ad to draw” feature. Google collects the advertising ID, approximate location inferred from your IP address, device information, ad interactions, and crash and diagnostic data to show and measure ads and prevent fraud. You can reset or delete the advertising ID in your phone's privacy &gt; ads settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use its services</a>.</li>
 <li><b>Purchases (Google Play Billing):</b> pets and premium are bought through Google Play. Payment details such as card numbers are never shared with the developer; the app only checks with Google Play whether you own an item.</li>
-<li><b>Friend visits:</b> an invite link holds only the pet type and growth, the time it was sent, and the name and short message you typed. You send it yourself through an app you choose, and the name and message are never sent to the developer's server. When you send a pet you got with a gift code, the app gets a visit pass, valid for several days, from the developer's server and adds it to the link; your friend's app uses the pass to download the pet's art. If the link opens in a browser, a GitHub Pages page is shown, and the invite stays in the part of the address after #, which is not sent to the web server (GitHub may keep standard access logs). Guests you welcome are stored only on your device for 24 hours.</li>
+<li><b>Friend visits:</b> an invite link holds only the pet type and growth, the time it was sent, the name and short message (or letter) you typed, and whether it is a visit, a letter or a prank. You send it yourself through an app you choose, and the name, message and letter are never sent to the developer's server. When you send a pet you got with a gift code, the app gets a visit pass, valid for several days, from the developer's server and adds it to the link; your friend's app uses the pass to download the pet's art. If the link opens in a browser, a GitHub Pages page is shown, and the invite stays in the part of the address after #, which is not sent to the web server (GitHub may keep standard access logs). Guests you welcome are stored only on your device for 24 hours.</li>
+<li><b>Pet letters (developer's server):</b> the letter and your name travel only inside the invite link and are never sent to the developer's server. Anyone who receives the link can read the letter. When the recipient reads it, a random number made for that letter, whether a heart was sent, and the time it was read are stored on the developer's server and deleted after about 8 days. To stop such numbers being sent in bulk, the reader's IP address is turned into an unreadable value and stored with a count for about a day, then deleted (both records may remain in the server's recovery copies for up to 7 more days). While you wait for your letter to be read, the app and the live wallpaper send its number to the developer's server to check. The IP address received with that check is used only to reply and is not logged. If you let a letter you received wait to be opened later, its text is kept only on your device for up to 24 hours and is deleted as soon as you open it.</li>
 <li><b>Support email:</b> if you write to us, your address and message are used only to reply.</li>
 </ul>
 <h2>Developer's server and international processing</h2>
-<p>The developer's server is run by Cloudflare, Inc. (USA, privacyquestions@cloudflare.com) on the developer's behalf. For the notice, feature status, pet art, gift code and visit features above, your IP address, the pet requested, the gift code you enter and visit passes are sent over an encrypted connection when you use them, and are processed in the United States and other countries where Cloudflare has data centers. The only user-related information the developer's server stores is the wrong-try record described above. Information Cloudflare handles for its own security purposes is covered by the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>. Nothing is sent while your device is offline; you can still live with the built-in pets.</p>
+<p>The developer's server is run by Cloudflare, Inc. (USA, privacyquestions@cloudflare.com) on the developer's behalf. For the notice, feature status, pet art, gift code, visit and letter features above, your IP address, the pet requested, the gift code you enter, visit passes, and each letter's random number and heart are sent over an encrypted connection when you use them (while you wait for a letter to be read, also when the live wallpaper is showing), and are processed in the United States and other countries where Cloudflare has data centers. The only user-related information the developer's server stores is the wrong-try record for gift codes and the letter records (read and count) described above. Information Cloudflare handles for its own security purposes is covered by the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>. Nothing is sent while your device is offline; you can still live with the built-in pets.</p>
 <h2>Used only on your device</h2>
 <p>Notification access (new messages, missed calls and notifications from apps you choose; for the app picker, only the names of apps that recently sent notifications are remembered on your device, never their content), calendar events, step counts and background photos are used only to show them in the app, and only if you turn those features on. They are not sent to the developer or anyone else.</p>
 <h2>Storage and deletion</h2>
-<p>Data stays on your device and is removed when you uninstall. If Google backup is on, app data may be backed up to your own Google account, where you can delete it. Downloaded pet art, gift pet verification data and the names you gave gift pets are not backed up.</p>
-<h2>Changes</h2><p>Effective December 24, 2026 (previous version: December 21, 2026). Updates will be posted on this page.</p>
+<p>Data stays on your device and is removed when you uninstall. If Google backup is on, app data may be backed up to your own Google account, where you can delete it. Downloaded pet art, gift pet verification data, the names you gave gift pets, and letters and delivery records are not backed up.</p>
+<h2>Changes</h2><p>Effective December 26, 2026 (previous version: December 24, 2026). Updates will be posted on this page.</p>
 <h2>Children</h2><p>Gazelings is not directed at children under 13.</p>
 <h2>Contact</h2><p>woojin9.choe@gmail.com</p>
 </div></body></html>
